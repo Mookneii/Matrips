@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matrip</title>
+    <link rel="shortcut icon" href="./matrip-logo.png" type="image/x-icon" />
+    <link href="./output.css" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1"
+      type="module"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-gray-100">
+    <!-- nav -->
+    <nav class="fixed top-0 left-0 w-full bg-gray-800 h-16 z-50 shadow-lg">
+      <div
+        class="max-w-7xl mx-auto px-4 h-full flex items-center justify-between"
+      >
+        <!-- Logo -->
+        <div class="flex items-center">
+          <img src="./matrip-logo.png" alt="logo" class="h-8 w-auto" />
+        </div>
+
+        <!-- Menu -->
+        <div class="hidden sm:flex space-x-6">
+          <a href="./index.html" class="text-gray-300 hover:text-white px-3 py-2">Place</a>
+          <a href="AboutUs.html" class="text-gray-300 hover:text-white px-3 py-2">About</a>
+          <a href="./ContactUs.html" class="text-gray-300 hover:text-white px-3 py-2"
+            >Contact Us</a
+          >
+        </div>
+
+        <!-- Login -->
+        <div class="flex items-center">
+          <a
+            href="./Login.html"
+            class="px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-500"
+          >
+            Login
+          </a>
+        </div>
+      </div>
+    </nav>
+    <section class="bg-[#0d1627] text-white py-20 px-6">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+
+    <div data-aos="fade-right" data-aos-duration="1200">
+      <p class="text-blue-400 font-semibold tracking-widest mb-2">CONTACT</p>
+      <h1 class="text-5xl font-bold mb-6">Get in Touch</h1>
+
+      <p class="text-lg text-gray-300 mb-12">
+        We're here to help you plan your perfect trip.
+      </p>
+
+      <!-- Address -->
+      <div class="flex items-start gap-4 mb-10">
+        <div class="bg-blue-400 p-4 rounded-xl">
+          <i class="fa-solid fa-location-dot text-white text-xl"></i>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold mb-1">Our Address</h3>
+          <p class="text-gray-300">Phnom Penh City, Cambodia</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4 mb-10">
+        <div class="bg-blue-400 p-4 rounded-xl">
+          <i class="fa-solid fa-phone text-white text-xl"></i>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold mb-1">Contact</h3>
+          <p class="text-gray-300">+855 12 345 678</p>
+          <p class="text-gray-300">info@matripcambodai.com</p>
+        </div>
+      </div>
+
+      
+      <div class="flex items-start gap-4">
+        <div class="bg-blue-400 p-4 rounded-xl">
+          <i class="fa-solid fa-clock text-white text-xl"></i>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold mb-1">Working Hours</h3>
+          <p class="text-gray-300">Mon–Fri: 08:00–20:00</p>
+          <p class="text-gray-300">Sat–Sun: 08:00–17:00</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- right -->
+    <div 
+      class="bg-[#111d33] p-10 rounded-2xl shadow-xl"
+      data-aos="fade-left" 
+      data-aos-duration="1200"
+    >
+      <h2 class="text-2xl font-bold mb-6">Ready to Get Started?</h2>
+
+      <form class="space-y-6">
+        <input 
+          type="text" 
+          placeholder="Your name" 
+          class="w-full px-5 py-3 rounded-xl bg-[#1a2a44] text-white placeholder-gray-400 outline-none focus:ring-2 focus:ring-blue-500"
+        >
+
+        <input 
+          type="email" 
+          placeholder="Your email" 
+          class="w-full px-5 py-3 rounded-xl bg-[#1a2a44] text-white placeholder-gray-400 outline-none focus:ring-2 focus:ring-blue-500"
+        >
+
+        <textarea 
+          rows="5" 
+          placeholder="Your message..." 
+          class="w-full px-5 py-3 rounded-xl bg-[#1a2a44] text-white placeholder-gray-400 outline-none focus:ring-2 focus:ring-blue-500"
+        ></textarea>
+
+        <button 
+          class="w-full py-3 bg-blue-700 hover:bg-blue-600 text-white font-semibold text-lg rounded-xl transition-colors">
+          Send Message
+        </button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+      <div
+        class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10"
+      >
+        <!-- Logo -->
+        <div>
+          <h1 class="text-3xl font-bold text-white mb-4">Matrip</h1>
+          <p class="text-gray-400">
+            Discover beautiful places around the world. Travel. Explore. Enjoy.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-xl font-semibold text-white mb-4">Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:text-white">Home</a></li>
+            <li><a href="#" class="hover:text-white">Places</a></li>
+            <li><a href="#" class="hover:text-white">About</a></li>
+            <li><a href="#" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div>
+          <h3 class="text-xl font-semibold text-white mb-4">Support</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:text-white">Help Center</a></li>
+            <li><a href="#" class="hover:text-white">Terms of Service</a></li>
+            <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+            <li><a href="#" class="hover:text-white">Report Issues</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h3 class="text-xl font-semibold text-white mb-4">
+            Join Our Newsletter
+          </h3>
+          <p class="text-gray-400 mb-4">Stay updated with new travel places.</p>
+
+          <div class="flex">
+            <input
+              type="text"
+              placeholder="Your email"
+              class="w-full px-3 py-2 rounded-l-md bg-gray-800 border border-gray-700 text-gray-300 focus:outline-none"
+            />
+
+            <button
+              class="px-4 bg-indigo-600 text-white rounded-r-md hover:bg-indigo-500"
+            >
+              Join
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-500"
+      >
+        © 2025 Matrip. All rights reserved.
+      </div>
+    </footer>
+  </body>
+  <script>
+    AOS.init();
+  </script>
+</html>
